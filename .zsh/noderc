@@ -24,11 +24,8 @@ function enable-nvs()
   fi
 }
 
-if read_env_flag "$PREFER_NVM"; then
-  enable-nvm
-else
-  enable-nvs
-fi
-
-
-
+#if read_env_flag "$PREFER_NVM"; then
+#  enable-nvm
+#else
+#  enable-nvs
+#fi

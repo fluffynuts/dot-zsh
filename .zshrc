@@ -89,7 +89,6 @@ fi
 
 # To customize prompt, run `p10k configure` or edit ~/.zsh/p10k.
 [[ ! -f ~/.zsh/p10k ]] || source ~/.zsh/p10k
-[ -f .node-version ] || [ -f .nvmrc ] && nvs auto
 
 # pnpm
 export PNPM_HOME="/home/davydm/.local/share/pnpm"
