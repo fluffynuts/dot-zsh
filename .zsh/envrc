@@ -21,3 +21,4 @@ export GOPATH=$HOME/.go
 export PNPM_HOME=${HOME}/.local/share/pnpm
 export PATH=$PATH:$GOPATH/bin:$PNPM_HOME:${HOME}/.local/bin
 export DOTNET_CLI_TELEMETRY_OPTOUT=1
+export GIT_DEFAULT_UPSTREAM=origin
